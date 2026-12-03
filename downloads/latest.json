@@ -1,0 +1,9 @@
+{
+  "name": "air-plugin",
+  "version": "1.4.0",
+  "sourceCommit": "ba2a08f2242e102398e669db54337ae3c20f1138",
+  "archive": "AIR-Plugin.zip",
+  "status": "installation-candidate",
+  "verification": "package structure only; independent account installation pending",
+  "zipGitBlobSha": "c8499f5bcbd8a7ea1f43b0eacd8298d16b50a727"
+}

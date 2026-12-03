@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "air-plugin",
+  "version": "1.4.0",
+  "description": "Connect your authorized AIR account to architectural AI workflows through MCP.",
+  "keywords": [
+    "architecture",
+    "rendering",
+    "visualization"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AIR Plugin",
+        "shortDescription": "Architectural AI through AIR MCP",
+        "longDescription": "Connect your own authorized AIR account to AIR's architectural workflows. Inspect Gallery images, quote rendering or editing, approve a bounded image workflow, and review alternatives. Other capabilities depend on the live MCP tools and account permissions. Credits may be consumed only with explicit approval. Conceptual images are not CAD, engineering or code-compliance validation.",
+        "category": "Productivity",
+        "capabilities": [
+          "Architectural rendering and editing",
+          "Credit quotation and bounded execution",
+          "Image comparison and review"
+        ],
+        "defaultPrompt": [
+          "Show my AIR Gallery images without generating anything.",
+          "Quote a faithful render of my selected Gallery image.",
+          "Compare two models within an approved credit budget."
+        ],
+        "brandColor": "#2563EB",
+        "logo": "./assets/logo.svg",
+        "composerIcon": "./assets/logo.svg"
+      }
+    }
+  }
+}
